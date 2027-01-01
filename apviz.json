@@ -1,0 +1,530 @@
+{
+ "format": 1,
+ "models": [
+  {
+   "id": "labubu",
+   "name": "Labubu 涂装",
+   "version": "1.0",
+   "author": "Savina",
+   "description": "把 Labubu 涂鸦改色膜贴到原厂 Model 3 车身上，走原厂春节膜同款渲染管线，自动应用、无需手动切换皮肤。车灯、转向、刹车、开门等原厂动作全部保留。",
+   "changes": "首次发布。",
+   "requires": {
+    "cars": [
+     "MODEL_3"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
+    ]
+   },
+   "root": "models/labubu/resources",
+   "pictures": "models/labubu/preview",
+   "shot_titles": {},
+   "files": [
+    {
+     "path": ".import/labubu.png-fc85f4c2d1306e9cbffba5fe908ce262.stex",
+     "size": 1024288,
+     "sha256": "1829e975bdcb1113c79d506101ca9da7d2728b339ba585cc4e8596b4cbe7b85a"
+    },
+    {
+     "path": "Ego/3/LabubuSkin.gd",
+     "size": 1018,
+     "sha256": "c870fc76ed41bb29182a5421f5c20bfb1f437f57ab987cda5736052198843b00"
+    },
+    {
+     "path": "Ego/3/Model_3.tscn",
+     "size": 51205,
+     "sha256": "82ef0f46a389138c9b53bc3d898060c2a05fa8c6ad2f36a4f77fdb807535341f"
+    },
+    {
+     "path": "Ego/3/Textures/Skins/labubu.png",
+     "size": 999875,
+     "sha256": "0c39269079511c876bfa0a88c3f28d564c292591aac92070fc5cfc65c27d6d57"
+    },
+    {
+     "path": "Ego/3/Textures/Skins/labubu.png.import",
+     "size": 667,
+     "sha256": "162984a8c56d114bbb9303e931937cb8950648f6448f0752a3e9ae20c9de448c"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Exterior.material",
+    "Ego/3/Exterior_Fade.material",
+    "Ego/3/Fog_Cover.material",
+    "Ego/3/Glass_Fade_Skybox.material",
+    "Ego/3/Glass_Interior.material",
+    "Ego/3/Glass_Interior_Fade.material",
+    "Ego/3/Glass_Interior_Tinted.material",
+    "Ego/3/Glass_Interior_Tinted_Fade.material",
+    "Ego/3/Glass_Lights.material",
+    "Ego/3/Glass_Skybox.material",
+    "Ego/3/Glass_Tinted_Fade_Skybox.material",
+    "Ego/3/Glass_Tinted_Skybox.material",
+    "Ego/3/Ground_Plane.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Illumination.material",
+    "Ego/3/Illumination_Global.material",
+    "Ego/3/Interior_Black.material",
+    "Ego/3/Interior_Fade.material",
+    "Ego/3/Lights.material",
+    "Ego/3/Lights_Global.material",
+    "Ego/3/Objects/Body.glb",
+    "Ego/3/Objects/Brake_Lights_Center.obj",
+    "Ego/3/Objects/Brake_Lights_GLOBAL.obj",
+    "Ego/3/Objects/Brake_Lights_Left.obj",
+    "Ego/3/Objects/Brake_Lights_Left_ECE.obj",
+    "Ego/3/Objects/Brake_Lights_Right.obj",
+    "Ego/3/Objects/Brake_Lights_Right_ECE.obj",
+    "Ego/3/Objects/Charge_Cap.obj",
+    "Ego/3/Objects/Charge_Cap_GLOBAL.obj",
+    "Ego/3/Objects/Chargeport.obj",
+    "Ego/3/Objects/DRL.obj",
+    "Ego/3/Objects/DRL_GLOBAL.obj",
+    "Ego/3/Objects/Defrost_Front.obj",
+    "Ego/3/Objects/Defrost_Rear.obj",
+    "Ego/3/Objects/Door_LF.glb",
+    "Ego/3/Objects/Door_LF_Mirror.glb",
+    "Ego/3/Objects/Door_LR.glb",
+    "Ego/3/Objects/Door_RF.glb",
+    "Ego/3/Objects/Door_RF_Mirror.glb",
+    "Ego/3/Objects/Door_RR.glb",
+    "Ego/3/Objects/Floor.obj",
+    "Ego/3/Objects/Fog_Lights_Front.obj",
+    "Ego/3/Objects/Fog_Lights_Front_GLOBAL.obj",
+    "Ego/3/Objects/Fog_Lights_Rear_Left_GLOBAL.obj",
+    "Ego/3/Objects/Fog_Lights_Rear_Right_GLOBAL.obj",
+    "Ego/3/Objects/Foglights_Cover.obj",
+    "Ego/3/Objects/Headlights.obj",
+    "Ego/3/Objects/Headlights_GLOBAL.obj",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Headlights_Rear.obj",
+    "Ego/3/Objects/Headlights_Rear_GLOBAL.obj",
+    "Ego/3/Objects/Headlights_Trunk.obj",
+    "Ego/3/Objects/Headlights_Trunk_GLOBAL.obj",
+    "Ego/3/Objects/Hood.glb",
+    "Ego/3/Objects/Interior1.obj",
+    "Ego/3/Objects/Interior_RHD.obj",
+    "Ego/3/Objects/Left_Turn_Signal.obj",
+    "Ego/3/Objects/Left_Turn_Signal_GLOBAL.obj",
+    "Ego/3/Objects/Left_Turn_Signal_Rear_ECE.obj",
+    "Ego/3/Objects/Left_Turn_Signal_Rear_GLOBAL.obj",
+    "Ego/3/Objects/Lights.obj",
+    "Ego/3/Objects/Lights_GLOBAL.obj",
+    "Ego/3/Objects/Lights_Glass.obj",
+    "Ego/3/Objects/Lights_Rear.obj",
+    "Ego/3/Objects/Lights_Rear_GLOBAL.obj",
+    "Ego/3/Objects/Lights_Trunk.obj",
+    "Ego/3/Objects/Lights_Trunk_GLOBAL.obj",
+    "Ego/3/Objects/Lights_Trunk_Glass.obj",
+    "Ego/3/Objects/Plate_EU.obj",
+    "Ego/3/Objects/Plate_US.obj",
+    "Ego/3/Objects/Reverse_Lights_Left.obj",
+    "Ego/3/Objects/Reverse_Lights_Right.obj",
+    "Ego/3/Objects/Right_Turn_Signal.obj",
+    "Ego/3/Objects/Right_Turn_Signal_GLOBAL.obj",
+    "Ego/3/Objects/Right_Turn_Signal_Rear_ECE.obj",
+    "Ego/3/Objects/Right_Turn_Signal_Rear_GLOBAL.obj",
+    "Ego/3/Objects/Spoiler1.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Objects/Trunk.glb",
+    "Ego/3/Objects/Trunk_Bracket1.obj",
+    "Ego/3/Objects/Trunk_Bracket2.obj",
+    "Ego/3/Objects/Trunk_Card.obj",
+    "Ego/3/Objects/Window_LF.obj",
+    "Ego/3/Objects/Window_LR.obj",
+    "Ego/3/Objects/Window_RF.obj",
+    "Ego/3/Objects/Window_RR.obj",
+    "Ego/3/Objects/Windows_Top.obj",
+    "Ego/3/PaintSkybox.material",
+    "Ego/3/Paint_Rough.material",
+    "Ego/3/Plates.material",
+    "Ego/3/Screen_Night.material",
+    "Ego/3/Screen_Night_RHD.material",
+    "Ego/3/Spoiler.material",
+    "Ego/3/Stoplights_Projection.material",
+    "Ego/3/Textures/Exterior_BC.png",
+    "Ego/3/Textures/Exterior_MRA.png",
+    "Ego/Brakes/Brakes_Perf_F.tscn",
+    "Ego/Brakes/Brakes_Perf_R.tscn",
+    "Ego/Brakes/Brakes_Std_F.tscn",
+    "Ego/Brakes/Brakes_Std_R.tscn",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/labubu/preview/spin_00.jpg",
+      "size": 17203,
+      "sha256": "fcae85fb2b9ccf6716f253eac0aa75500261c4cfe8506588b876094b444e6706"
+     },
+     {
+      "path": "models/labubu/preview/spin_01.jpg",
+      "size": 17285,
+      "sha256": "bdbc5e28f93bdbd82079dadb1161f63781a79a350f2e2a7f4a076d1f2dcc122e"
+     },
+     {
+      "path": "models/labubu/preview/spin_02.jpg",
+      "size": 17845,
+      "sha256": "128fc622d4a8a068f6f58ad373b40f198aa3317709b3ddefb6f56afa64a14859"
+     },
+     {
+      "path": "models/labubu/preview/spin_03.jpg",
+      "size": 18665,
+      "sha256": "f996482eec516e0bf66d71992978a9ea60c3667b847656d5c60b1479108d8b34"
+     },
+     {
+      "path": "models/labubu/preview/spin_04.jpg",
+      "size": 19010,
+      "sha256": "a7986343c5b4a98bf50bd687c637ef97f1aab8042a3e337f72eb330b73ed9a6a"
+     },
+     {
+      "path": "models/labubu/preview/spin_05.jpg",
+      "size": 19442,
+      "sha256": "7c7149772174aac5c2f75591ba41b07246dd832ea25c02e8120eb2047eb9a6a8"
+     },
+     {
+      "path": "models/labubu/preview/spin_06.jpg",
+      "size": 19820,
+      "sha256": "e237069cc2f2f573b4593f98490656fe498068f6aa3ed7edfd1fa09ad7cf070e"
+     },
+     {
+      "path": "models/labubu/preview/spin_07.jpg",
+      "size": 19884,
+      "sha256": "ebd7f3bc9f593981371aa076815357e77a2a01e97f2f26a8146f8c6e6e95eebb"
+     },
+     {
+      "path": "models/labubu/preview/spin_08.jpg",
+      "size": 19938,
+      "sha256": "4bb06cf0d771da7c1f2b5848c6db5db1d02ce455e7e7e2010ee87674b9760ab1"
+     },
+     {
+      "path": "models/labubu/preview/spin_09.jpg",
+      "size": 19980,
+      "sha256": "359101ea680cc885db693f7a9dc66fa9968b0c6cc508d407246135c29bae428e"
+     },
+     {
+      "path": "models/labubu/preview/spin_10.jpg",
+      "size": 20119,
+      "sha256": "7b59d981b60615a1841c8d85b26072087503c0d31acced8f77e422e158540990"
+     },
+     {
+      "path": "models/labubu/preview/spin_11.jpg",
+      "size": 19952,
+      "sha256": "dd4f80a414325a63859559e39c999310bf5b6c141078e8db7c86622e0191c7e2"
+     },
+     {
+      "path": "models/labubu/preview/spin_12.jpg",
+      "size": 19994,
+      "sha256": "7e9d4aeee8e81230190236e1f8e459cbc27e93f403e70195d145989d7d80a4ed"
+     },
+     {
+      "path": "models/labubu/preview/spin_13.jpg",
+      "size": 19930,
+      "sha256": "2f550f7ee4930f8e3a54422a77e4ac55d45245fa583cbe53b6a6d5b75be1b423"
+     },
+     {
+      "path": "models/labubu/preview/spin_14.jpg",
+      "size": 19732,
+      "sha256": "78440ef0875f130e7655892e7d854abf53e5eff7a01ff9c192fe7a1692eb7653"
+     },
+     {
+      "path": "models/labubu/preview/spin_15.jpg",
+      "size": 19528,
+      "sha256": "e491e32109ede6bede68d5ecd8485b06a4ed499f60835129d57fb0cd36bb7f5e"
+     },
+     {
+      "path": "models/labubu/preview/spin_16.jpg",
+      "size": 19418,
+      "sha256": "a233d20741a05e7e5f43689147102fb393df9b49c8570be46d4202852d4d655f"
+     },
+     {
+      "path": "models/labubu/preview/spin_17.jpg",
+      "size": 19445,
+      "sha256": "e83fee6937a99cba799acfd98014fc349bd43a5a2cd85889966e261b912b2282"
+     },
+     {
+      "path": "models/labubu/preview/spin_18.jpg",
+      "size": 19538,
+      "sha256": "784c1fc435f46a84b88cf9792bed2431f9b2a89ee4fb294ed8af7c90cc37850a"
+     },
+     {
+      "path": "models/labubu/preview/spin_19.jpg",
+      "size": 19581,
+      "sha256": "41f847323b426641bc36b3d2fc090e76935a9775f339a78280280102ac4e34e7"
+     },
+     {
+      "path": "models/labubu/preview/spin_20.jpg",
+      "size": 19405,
+      "sha256": "0ea6f610fa3e03bee882b464cdea1ffbd903036b5aaabc9e7538e93c50fae61b"
+     },
+     {
+      "path": "models/labubu/preview/spin_21.jpg",
+      "size": 19609,
+      "sha256": "70af656340bcaaf5dc39cbbe746429a9307a3974665a7a8834adba06cfeb16dd"
+     },
+     {
+      "path": "models/labubu/preview/spin_22.jpg",
+      "size": 19531,
+      "sha256": "5c1b6cf532228f0e1213beffc6c4be50dceaeebad08bfaaa8fc16e070288fc22"
+     },
+     {
+      "path": "models/labubu/preview/spin_23.jpg",
+      "size": 19461,
+      "sha256": "d9fbcd2a86be03fa687811cebb5e1285b3a2470a1b0515112e09610ac2d59cc3"
+     },
+     {
+      "path": "models/labubu/preview/spin_24.jpg",
+      "size": 19486,
+      "sha256": "408ebba71139d537d281abc3230bc5e91e389151bd0b329a13cd1c927a5d75e0"
+     },
+     {
+      "path": "models/labubu/preview/spin_25.jpg",
+      "size": 19499,
+      "sha256": "b8fa0779a6cab1dcd145760a19fd67775a3098566fede7db59e59efd9267d97f"
+     },
+     {
+      "path": "models/labubu/preview/spin_26.jpg",
+      "size": 19391,
+      "sha256": "0ec6aafacd79ce32d5aeec4d04c7db73c918a28435f20f5f07b821695fd9a06e"
+     },
+     {
+      "path": "models/labubu/preview/spin_27.jpg",
+      "size": 19250,
+      "sha256": "60e2e086a4a5f74ed52acd934f9343120bd2a27958833e50230c5439193c2b75"
+     },
+     {
+      "path": "models/labubu/preview/spin_28.jpg",
+      "size": 19015,
+      "sha256": "f3e8b24adc69ec77b18e05e9048cff176804fcf96466d856769e02e26576a905"
+     },
+     {
+      "path": "models/labubu/preview/spin_29.jpg",
+      "size": 18902,
+      "sha256": "3719dc30ac0e5619083efd6fd765715a22c5f8e3da743fe4723e42092611e570"
+     },
+     {
+      "path": "models/labubu/preview/spin_30.jpg",
+      "size": 18859,
+      "sha256": "3f3a208a258608a29122eae58b96acad90454b15edea24a262a4d11fa5d22f16"
+     },
+     {
+      "path": "models/labubu/preview/spin_31.jpg",
+      "size": 18653,
+      "sha256": "aacc74dc9d09ca79c72a2e4815fc5a1ccf5cc4f0abd95f9e493b516fcf072fa5"
+     },
+     {
+      "path": "models/labubu/preview/spin_32.jpg",
+      "size": 18204,
+      "sha256": "9f701c9691ea003ac622265290336167d6424e04f62cb09db994a06133f9feef"
+     },
+     {
+      "path": "models/labubu/preview/spin_33.jpg",
+      "size": 17821,
+      "sha256": "b3d1adb12c763e7cba819004bd1e93ccfd2a3c40fc8cbf25b96a993f44647ad5"
+     },
+     {
+      "path": "models/labubu/preview/spin_34.jpg",
+      "size": 17404,
+      "sha256": "f0f6a85d50d287569e493feeff4762903604a67f26df1b0341edf30e0a58dc46"
+     },
+     {
+      "path": "models/labubu/preview/spin_35.jpg",
+      "size": 17376,
+      "sha256": "b6141366a28315cb128d4e102fe045b29e2ff173c17116a5c2980abd1d36dc50"
+     },
+     {
+      "path": "models/labubu/preview/spin_36.jpg",
+      "size": 17440,
+      "sha256": "e28cb29d372bb6d599d19a3e4f2987ad4dedb1d5898aa405b99d3c642dfda482"
+     },
+     {
+      "path": "models/labubu/preview/spin_37.jpg",
+      "size": 17458,
+      "sha256": "b18a0c593b25371ec5c0bdc83e8765021e3514f52e5f113026c9e1984a081b79"
+     },
+     {
+      "path": "models/labubu/preview/spin_38.jpg",
+      "size": 17319,
+      "sha256": "8e922d143ea5d67b4b36049dfa184059d7167cdbd197918f7d4f71a117e10fe9"
+     },
+     {
+      "path": "models/labubu/preview/spin_39.jpg",
+      "size": 17683,
+      "sha256": "94b215b455e141397826b7183970d8f985da2314b1481b3cb2e630731ad1a78f"
+     },
+     {
+      "path": "models/labubu/preview/spin_40.jpg",
+      "size": 17984,
+      "sha256": "23bc5d36d357b4afd10363a0c523652907c0d8d5b318136f6cd743662efe6803"
+     },
+     {
+      "path": "models/labubu/preview/spin_41.jpg",
+      "size": 18175,
+      "sha256": "0f24c26ac7c25835fcab3fcf832345a0cd03be5ceb3cba732f84386e968f731c"
+     },
+     {
+      "path": "models/labubu/preview/spin_42.jpg",
+      "size": 18331,
+      "sha256": "c84c5789534f6a6525d83f21d48e9f4516bee25b14b377cc3c34af08da8e9000"
+     },
+     {
+      "path": "models/labubu/preview/spin_43.jpg",
+      "size": 18181,
+      "sha256": "46f8ec9e34a2b5a5101e09e7ea36289a198b17e0f3702b756b26bd0942e0eaae"
+     },
+     {
+      "path": "models/labubu/preview/spin_44.jpg",
+      "size": 18171,
+      "sha256": "3a3ed58caca92726d48921fc8f650d81c889e9c4a22ddc84085edb57c063c2de"
+     },
+     {
+      "path": "models/labubu/preview/spin_45.jpg",
+      "size": 18248,
+      "sha256": "d3cf42d76560ec9068cbd59ff74c92c473faf2f3c0b4a776235b62820f0532c2"
+     },
+     {
+      "path": "models/labubu/preview/spin_46.jpg",
+      "size": 18411,
+      "sha256": "2831d219c39ab010ae0ef8a282ee7a1a1379b8f8f0958c135f216fb3e9118be7"
+     },
+     {
+      "path": "models/labubu/preview/spin_47.jpg",
+      "size": 18571,
+      "sha256": "ff98d19e5a30609bda783071cd3dd1f5b5744ac0e1574971b2ca7a95e8b48fa8"
+     },
+     {
+      "path": "models/labubu/preview/spin_48.jpg",
+      "size": 18440,
+      "sha256": "1a7e3969da07a10ad3033d86ac67d8626b55a51e782088584393db1542f37326"
+     },
+     {
+      "path": "models/labubu/preview/spin_49.jpg",
+      "size": 18267,
+      "sha256": "9f95dce45ff81073b467594f5bf9f2d9c62bf7557a41c6ae69166287d98cc6c5"
+     },
+     {
+      "path": "models/labubu/preview/spin_50.jpg",
+      "size": 18142,
+      "sha256": "9136ad808229212bd44fb527783b25a4ad528d5bd6293196f3e08faafb31ae36"
+     },
+     {
+      "path": "models/labubu/preview/spin_51.jpg",
+      "size": 18071,
+      "sha256": "792d05ab8fda18d3547471ace84f13f3244b6643698718314cb4659b6c9762de"
+     },
+     {
+      "path": "models/labubu/preview/spin_52.jpg",
+      "size": 17951,
+      "sha256": "a258bdb68a1b651ab9a46bb95c1bbb5f3be50d946ab93f14cfedb28c7bb2616f"
+     },
+     {
+      "path": "models/labubu/preview/spin_53.jpg",
+      "size": 18091,
+      "sha256": "6ddbdd2b4a8ab0e2295db3f64f0133e619a37296c40e8cc60ff6abdfc42a1c19"
+     },
+     {
+      "path": "models/labubu/preview/spin_54.jpg",
+      "size": 18060,
+      "sha256": "900d9959a102719c6fe8bb70dba8552df26234ee21e796802767c17a2fd74f7c"
+     },
+     {
+      "path": "models/labubu/preview/spin_55.jpg",
+      "size": 17966,
+      "sha256": "38b7bd68eb6ed61bddeb3259ec6f2e42ca24b4059dadbfb45af1f21f2e5f1d6d"
+     },
+     {
+      "path": "models/labubu/preview/spin_56.jpg",
+      "size": 17915,
+      "sha256": "86bbcb42610070e73ff829845d69188602a9b720153225e636b5384c696de777"
+     },
+     {
+      "path": "models/labubu/preview/spin_57.jpg",
+      "size": 18056,
+      "sha256": "ffc729608b134855eaa29af7a2b7d231ac0587f2405cf8ab7f2e1d02b89c3e0d"
+     },
+     {
+      "path": "models/labubu/preview/spin_58.jpg",
+      "size": 18305,
+      "sha256": "81627c116437b8e74194860bc2aab87273ca29e22532cfd35767c2d69bc2f885"
+     },
+     {
+      "path": "models/labubu/preview/spin_59.jpg",
+      "size": 18435,
+      "sha256": "651401956cc5fa840a3aeb0e43a871f179a8b630b952e5339a8e4c8c45a4d01b"
+     },
+     {
+      "path": "models/labubu/preview/spin_60.jpg",
+      "size": 18497,
+      "sha256": "e5ab5dd95b55877ffdcee5eaeec5ef4f04449a274edb57a2c847eb4250a8f7cd"
+     },
+     {
+      "path": "models/labubu/preview/spin_61.jpg",
+      "size": 18524,
+      "sha256": "09dcd46a7a04e1538c2754f57fdd2003e7be9fd395b67275b33d2f121c0eaf0b"
+     },
+     {
+      "path": "models/labubu/preview/spin_62.jpg",
+      "size": 18800,
+      "sha256": "f552844f78cba4f6ea633bc0d8eac92531514c1f88def3c8520f9aca1fffcf5e"
+     },
+     {
+      "path": "models/labubu/preview/spin_63.jpg",
+      "size": 18589,
+      "sha256": "96d6ea1901616be6f7f0778c82a6828de049c4ec0a58f3502c98e787f35d2b79"
+     },
+     {
+      "path": "models/labubu/preview/spin_64.jpg",
+      "size": 18673,
+      "sha256": "b63864177cbee7a499bcdd6b22b281b4b9962ffef4dd2bead9402583e7642364"
+     },
+     {
+      "path": "models/labubu/preview/spin_65.jpg",
+      "size": 18838,
+      "sha256": "3b23d59a1cad3b9a206a6b1a5701b1b7a97aa541efe7acc51a7edbe54abf112b"
+     },
+     {
+      "path": "models/labubu/preview/spin_66.jpg",
+      "size": 18804,
+      "sha256": "166365f763d1e48d72af528f19441c5ad097cfb68de5645156cad134c1914df8"
+     },
+     {
+      "path": "models/labubu/preview/spin_67.jpg",
+      "size": 18624,
+      "sha256": "9a05ffa7ef020f02aa01a0b4abac8d817041d2fdebd069723874247d36c260a9"
+     },
+     {
+      "path": "models/labubu/preview/spin_68.jpg",
+      "size": 18377,
+      "sha256": "7d80e655be6c10b402591368a3f2a84ce91ec7ad488fee286e13b332c9b56e82"
+     },
+     {
+      "path": "models/labubu/preview/spin_69.jpg",
+      "size": 18148,
+      "sha256": "420cce507eb770d9687739b861b74bcbe494d265f60d2639b6ed4c7a207e6f26"
+     },
+     {
+      "path": "models/labubu/preview/spin_70.jpg",
+      "size": 17504,
+      "sha256": "236ffc145b04cb0ef2fd90b6ed6c46af828c86cb7d68b4764867d7ef8872146e"
+     },
+     {
+      "path": "models/labubu/preview/spin_71.jpg",
+      "size": 17181,
+      "sha256": "ea8e592d09f9af75d3a9325bc86380f2b0cd09ee50f0639cee065ee23dbe77bc"
+     }
+    ],
+    "shots": []
+   },
+   "download_size": 2769731
+  }
+ ]
+}

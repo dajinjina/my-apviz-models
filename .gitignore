@@ -1,0 +1,5 @@
+# 禁止把任何 Tesla 原厂资产或车机二进制推送到 GitHub
+ap_visualization.zip
+godot
+*.stex.import
+car-assets/
